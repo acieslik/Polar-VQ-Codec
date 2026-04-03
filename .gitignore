@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+*.egg
+dist/
+build/
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# PyTorch checkpoints (large binary files)
+checkpoints*/*.pth
+*.pth
+
+# Training data (downloaded separately)
+data/train/
+data/div2k/
+
+# Debug / temporary
+debug.log
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Pytest
+.pytest_cache/
+
+# Internal discussion docs (not for public)
+TurboQuantDiscussion.md
+findings.md
+findings2.md
+README_old.md
+PHASE1_IMPLEMENTATION.md

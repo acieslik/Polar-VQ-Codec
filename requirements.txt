@@ -1,0 +1,10 @@
+torch>=2.0
+torchvision>=0.15
+pillow>=9.0
+numpy>=1.24
+matplotlib>=3.7
+pytorch-msssim>=1.0
+tqdm>=4.65
+torchac>=0.9.3
+datasets>=2.14
+tensorboard>=2.14
